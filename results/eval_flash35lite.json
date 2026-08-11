@@ -1,0 +1,68 @@
+{
+  "tag": "flash35lite",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "record_count": 11,
+  "records_attempted": 11,
+  "records_scored": 11,
+  "infrastructure_failures": 0,
+  "infrastructure_failure_ids": [],
+  "schema_validity_rate": 1.0,
+  "exact_record_accuracy": 0.8181818181818182,
+  "field_accuracy": {
+    "brand": 0.9090909090909091,
+    "product_name": 1.0,
+    "category": 1.0,
+    "size_value": 0.9090909090909091,
+    "size_unit": 0.9090909090909091,
+    "pack_count": 0.9090909090909091,
+    "variant": 1.0,
+    "is_organic": 1.0
+  },
+  "mean_field_accuracy": 0.9545454545454546,
+  "latency_p50_ms": 3299.4353999984014,
+  "latency_p95_ms": 7580.277799999749,
+  "prompt_tokens": 4116,
+  "completion_tokens": 863,
+  "reasoning_tokens": 0,
+  "total_tokens": 4979,
+  "estimated_cost_usd": 0.0033923,
+  "estimated_cost_per_1k_records_usd": 0.30839090909090905,
+  "mistakes": [
+    {
+      "id": 9,
+      "raw_text": "Tide Pods Original 42ct",
+      "errors": [
+        {
+          "field": "size_value",
+          "expected": null,
+          "got": 42.0
+        },
+        {
+          "field": "size_unit",
+          "expected": null,
+          "got": "ct"
+        },
+        {
+          "field": "pack_count",
+          "expected": 42,
+          "got": null
+        }
+      ],
+      "schema_valid": true,
+      "error": null
+    },
+    {
+      "id": 19,
+      "raw_text": "PC Organics Apple Juice 1L x4",
+      "errors": [
+        {
+          "field": "brand",
+          "expected": "PC Organics",
+          "got": "PC"
+        }
+      ],
+      "schema_valid": true,
+      "error": null
+    }
+  ]
+}

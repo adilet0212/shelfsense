@@ -1,0 +1,88 @@
+{
+  "tag": "flash36",
+  "model": "gemini/gemini-3.6-flash",
+  "record_count": 11,
+  "records_attempted": 18,
+  "records_scored": 11,
+  "infrastructure_failures": 7,
+  "infrastructure_failure_ids": [
+    11,
+    5,
+    28,
+    33,
+    25,
+    30,
+    7
+  ],
+  "schema_validity_rate": 0.9090909090909091,
+  "exact_record_accuracy": 0.9090909090909091,
+  "field_accuracy": {
+    "brand": 0.9090909090909091,
+    "product_name": 0.9090909090909091,
+    "category": 0.9090909090909091,
+    "size_value": 0.9090909090909091,
+    "size_unit": 0.9090909090909091,
+    "pack_count": 0.9090909090909091,
+    "variant": 0.9090909090909091,
+    "is_organic": 0.9090909090909091
+  },
+  "mean_field_accuracy": 0.9090909090909091,
+  "latency_p50_ms": 8398.261399999683,
+  "latency_p95_ms": 21432.848799999192,
+  "prompt_tokens": 4116,
+  "completion_tokens": 706,
+  "reasoning_tokens": 8883,
+  "total_tokens": 13705,
+  "estimated_cost_usd": 0.0780915,
+  "estimated_cost_per_1k_records_usd": 7.099227272727272,
+  "mistakes": [
+    {
+      "id": 4,
+      "raw_text": "COCA COLA 12 CANS 355ML EACH",
+      "errors": [
+        {
+          "field": "brand",
+          "expected": "Coca-Cola",
+          "got": null
+        },
+        {
+          "field": "product_name",
+          "expected": "Cola",
+          "got": null
+        },
+        {
+          "field": "category",
+          "expected": "beverages",
+          "got": null
+        },
+        {
+          "field": "size_value",
+          "expected": 355,
+          "got": null
+        },
+        {
+          "field": "size_unit",
+          "expected": "ml",
+          "got": null
+        },
+        {
+          "field": "pack_count",
+          "expected": 12,
+          "got": null
+        },
+        {
+          "field": "variant",
+          "expected": null,
+          "got": null
+        },
+        {
+          "field": "is_organic",
+          "expected": false,
+          "got": null
+        }
+      ],
+      "schema_valid": false,
+      "error": "no structured_output returned"
+    }
+  ]
+}

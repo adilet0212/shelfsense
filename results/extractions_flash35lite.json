@@ -1,0 +1,248 @@
+{
+  "model": "gemini/gemini-3.5-flash-lite",
+  "record_count": 11,
+  "results": [
+    {
+      "id": 1,
+      "raw_text": "ORG BANANA 2LB",
+      "prediction": {
+        "brand": null,
+        "product_name": "Banana",
+        "category": "produce",
+        "size_value": 2.0,
+        "size_unit": "lb",
+        "pack_count": null,
+        "variant": null,
+        "is_organic": true
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 7580.277799999749,
+      "usage": {
+        "prompt_tokens": 370,
+        "completion_tokens": 57,
+        "total_tokens": 427
+      }
+    },
+    {
+      "id": 2,
+      "raw_text": "Colgate TP 3pk Mint",
+      "prediction": {
+        "brand": "Colgate",
+        "product_name": "Toothpaste",
+        "category": "personal_care",
+        "size_value": null,
+        "size_unit": null,
+        "pack_count": 3,
+        "variant": "Mint",
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 3220.9673000015755,
+      "usage": {
+        "prompt_tokens": 371,
+        "completion_tokens": 76,
+        "total_tokens": 447
+      }
+    },
+    {
+      "id": 16,
+      "raw_text": "Ben&Jerrys Ice Cream Cherry Garcia PINT",
+      "prediction": {
+        "brand": "Ben & Jerry's",
+        "product_name": "Ice Cream",
+        "category": "frozen",
+        "size_value": null,
+        "size_unit": null,
+        "pack_count": null,
+        "variant": "Cherry Garcia",
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 4106.130699999994,
+      "usage": {
+        "prompt_tokens": 374,
+        "completion_tokens": 80,
+        "total_tokens": 454
+      }
+    },
+    {
+      "id": 18,
+      "raw_text": "FREE RUN EGGS DOZEN",
+      "prediction": {
+        "brand": null,
+        "product_name": "Eggs",
+        "category": "dairy",
+        "size_value": null,
+        "size_unit": null,
+        "pack_count": 12,
+        "variant": "Free Run",
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 3270.4629999989265,
+      "usage": {
+        "prompt_tokens": 370,
+        "completion_tokens": 76,
+        "total_tokens": 446
+      }
+    },
+    {
+      "id": 22,
+      "raw_text": "SAN PELLEGRINO SPARKLING WATER 6X330ML",
+      "prediction": {
+        "brand": "San Pellegrino",
+        "product_name": "Sparkling Water",
+        "category": "beverages",
+        "size_value": 330.0,
+        "size_unit": "ml",
+        "pack_count": 6,
+        "variant": null,
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 3320.7832999996754,
+      "usage": {
+        "prompt_tokens": 380,
+        "completion_tokens": 82,
+        "total_tokens": 462
+      }
+    },
+    {
+      "id": 9,
+      "raw_text": "Tide Pods Original 42ct",
+      "prediction": {
+        "brand": "Tide",
+        "product_name": "Pods",
+        "category": "household",
+        "size_value": 42.0,
+        "size_unit": "ct",
+        "pack_count": null,
+        "variant": "Original",
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 3098.3820000001288,
+      "usage": {
+        "prompt_tokens": 373,
+        "completion_tokens": 84,
+        "total_tokens": 457
+      }
+    },
+    {
+      "id": 15,
+      "raw_text": "Tropicana OJ No Pulp 1.75L",
+      "prediction": {
+        "brand": "Tropicana",
+        "product_name": "Orange Juice",
+        "category": "beverages",
+        "size_value": 1.75,
+        "size_unit": "l",
+        "pack_count": null,
+        "variant": "No Pulp",
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 3474.9658000000636,
+      "usage": {
+        "prompt_tokens": 376,
+        "completion_tokens": 82,
+        "total_tokens": 458
+      }
+    },
+    {
+      "id": 6,
+      "raw_text": "Kraft PB Creamy 500G",
+      "prediction": {
+        "brand": "Kraft",
+        "product_name": "Peanut Butter",
+        "category": "pantry",
+        "size_value": 500.0,
+        "size_unit": "g",
+        "pack_count": null,
+        "variant": "Creamy",
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 3023.8884999998845,
+      "usage": {
+        "prompt_tokens": 373,
+        "completion_tokens": 82,
+        "total_tokens": 455
+      }
+    },
+    {
+      "id": 19,
+      "raw_text": "PC Organics Apple Juice 1L x4",
+      "prediction": {
+        "brand": "PC",
+        "product_name": "Apple Juice",
+        "category": "beverages",
+        "size_value": 1.0,
+        "size_unit": "l",
+        "pack_count": 4,
+        "variant": null,
+        "is_organic": true
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 3290.5735000003915,
+      "usage": {
+        "prompt_tokens": 374,
+        "completion_tokens": 78,
+        "total_tokens": 452
+      }
+    },
+    {
+      "id": 40,
+      "raw_text": "presidents choice free from chicken breast 800 g",
+      "prediction": {
+        "brand": "President's Choice",
+        "product_name": "Chicken Breast",
+        "category": "meat_seafood",
+        "size_value": 800.0,
+        "size_unit": "g",
+        "pack_count": null,
+        "variant": "Free From",
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 3299.4353999984014,
+      "usage": {
+        "prompt_tokens": 376,
+        "completion_tokens": 85,
+        "total_tokens": 461
+      }
+    },
+    {
+      "id": 4,
+      "raw_text": "COCA COLA 12 CANS 355ML EACH",
+      "prediction": {
+        "brand": "Coca-Cola",
+        "product_name": "Cola",
+        "category": "beverages",
+        "size_value": 355.0,
+        "size_unit": "ml",
+        "pack_count": 12,
+        "variant": null,
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 3586.7341000011947,
+      "usage": {
+        "prompt_tokens": 379,
+        "completion_tokens": 81,
+        "total_tokens": 460
+      }
+    }
+  ]
+}

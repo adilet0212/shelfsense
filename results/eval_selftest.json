@@ -1,0 +1,93 @@
+{
+  "tag": "selftest",
+  "model": "selftest (no API calls)",
+  "record_count": 3,
+  "records_attempted": 3,
+  "records_scored": 3,
+  "infrastructure_failures": 0,
+  "infrastructure_failure_ids": [],
+  "schema_validity_rate": 0.6666666666666666,
+  "exact_record_accuracy": 0.3333333333333333,
+  "field_accuracy": {
+    "brand": 0.6666666666666666,
+    "product_name": 0.6666666666666666,
+    "category": 0.3333333333333333,
+    "size_value": 0.6666666666666666,
+    "size_unit": 0.6666666666666666,
+    "pack_count": 0.6666666666666666,
+    "variant": 0.6666666666666666,
+    "is_organic": 0.6666666666666666
+  },
+  "mean_field_accuracy": 0.625,
+  "latency_p50_ms": 200.0,
+  "latency_p95_ms": 300.0,
+  "prompt_tokens": 20,
+  "completion_tokens": 10,
+  "reasoning_tokens": 0,
+  "total_tokens": 30,
+  "estimated_cost_usd": null,
+  "estimated_cost_per_1k_records_usd": null,
+  "mistakes": [
+    {
+      "id": 2,
+      "raw_text": "Colgate TP 3pk Mint",
+      "errors": [
+        {
+          "field": "category",
+          "expected": "personal_care",
+          "got": "household"
+        }
+      ],
+      "schema_valid": true,
+      "error": null
+    },
+    {
+      "id": 3,
+      "raw_text": "chobani greek yogurt strawberry 5.3oz",
+      "errors": [
+        {
+          "field": "brand",
+          "expected": "Chobani",
+          "got": null
+        },
+        {
+          "field": "product_name",
+          "expected": "Greek Yogurt",
+          "got": null
+        },
+        {
+          "field": "category",
+          "expected": "dairy",
+          "got": null
+        },
+        {
+          "field": "size_value",
+          "expected": 5.3,
+          "got": null
+        },
+        {
+          "field": "size_unit",
+          "expected": "oz",
+          "got": null
+        },
+        {
+          "field": "pack_count",
+          "expected": null,
+          "got": null
+        },
+        {
+          "field": "variant",
+          "expected": "Strawberry",
+          "got": null
+        },
+        {
+          "field": "is_organic",
+          "expected": false,
+          "got": null
+        }
+      ],
+      "schema_valid": false,
+      "error": "simulated failure"
+    }
+  ]
+}
