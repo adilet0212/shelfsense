@@ -269,14 +269,38 @@ python -m src.evaluate --tag selftest
 
 Requires **Python 3.13+** (Continuum's floor) and a Gemini API key.
 
-```bash
-python -m venv .venv && .venv\Scripts\activate
-pip install shyftlabs-continuum
-cp .env.example .env          # then add your GEMINI_API_KEY
-python -m src.smoke_test      # verifies import, key, agent call, structured output
-python -m src.extract         # writes results/extractions_default.json
-python -m src.evaluate        # writes results/eval_default.{json,md}
+**Windows (PowerShell):**
+
+```powershell
+py -3.13 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+copy .env.example .env         # then put your key on the GEMINI_API_KEY= line
+.\.venv\Scripts\python.exe -m src.smoke_test
 ```
+
+**macOS / Linux:**
+
+```bash
+python3.13 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env           # then put your key on the GEMINI_API_KEY= line
+python -m src.smoke_test
+```
+
+Then run the pipeline (`python` below means the venv's interpreter — on Windows either
+activate with `.\.venv\Scripts\Activate.ps1` or keep calling
+`.\.venv\Scripts\python.exe` explicitly, which avoids PowerShell execution-policy
+prompts):
+
+```bash
+python -m src.extract         # writes results/extractions_default.json
+python -m src.evaluate --tag default
+```
+
+`src.smoke_test` checks four things separately — import, key present, a live agent call,
+and schema-validated structured output — so a failure tells you which one broke. Calling
+it with the system Python rather than the venv's is the most common trip-up; it surfaces
+as `ModuleNotFoundError: No module named 'pydantic'`.
 
 ### Reproducing the reported numbers without an API key
 
