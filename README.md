@@ -22,9 +22,55 @@ and it's the half most LLM demos skip.
 
 ## Results
 
-Two models, the same 11 records, the same prompt and schema. Every number below is
-measured — token counts and latencies come from the runs in `results/`, and the only
-quoted figures are the published per-token list prices.
+Every number below is measured. Token counts and latencies come from the runs cached in
+`results/`; the only quoted figures are the published per-token list prices.
+
+### Headline: `gemini-3.5-flash-lite`, 21 records
+
+| Metric | Result |
+|---|---|
+| Records scored | 21 of 21 attempted |
+| Schema validity | 100.0% |
+| Exact-record accuracy (all 8 fields) | 81.0% |
+| Mean field-level accuracy | 95.8% |
+| Latency p50 / p95 | 3,295 ms / 7,570 ms |
+| Est. cost / 1,000 records | $0.312 |
+
+| Attribute | Accuracy |
+|---|---|
+| `category` | 100.0% |
+| `is_organic` | 100.0% |
+| `brand` | 95.2% |
+| `size_value` | 95.2% |
+| `size_unit` | 95.2% |
+| `pack_count` | 95.2% |
+| `variant` | 95.2% |
+| `product_name` | 90.5% |
+
+**The errors cluster where my spec is ambiguous, not where the task is hard.** Four
+records were imperfect, and three of the four are boundary disputes I created:
+
+| Record | Expected | Got | Verdict |
+|---|---|---|---|
+| `Tide Pods Original 42ct` | `pack_count: 42` | `size_value: 42, size_unit: ct` | My fault — `ct` is in the unit enum *and* there is a `pack_count` field |
+| `campbells tomato soup condensed` | `Tomato Soup` / `Condensed` | `Soup` / `Tomato Condensed` | Where does the noun end and the variant begin? Spec doesn't say |
+| `Activia Probiotic Yogurt Vanilla` | `Probiotic Yogurt` | `Yogurt` | Same boundary question |
+| `PC Organics Apple Juice 1L x4` | `PC Organics` | `PC` | Genuinely debatable sub-brand |
+
+Meanwhile the fields with crisp definitions are perfect: **`category` 100%, `is_organic`
+100%** — including every negation trap (`Free Run` and `Free From` are health-coded but
+not organic, and none were misread). `product_name` is the weakest field at 90.5%, which
+is exactly what the grading rules predicted for strict exact match on free text.
+
+That is the eval doing its job: on this sample it is now measuring the fuzziness of my
+own schema more than the model's capability. The next iteration is a spec fix — forbid
+`ct` as a size unit, and define the noun/variant boundary explicitly — not a better prompt.
+
+### Accuracy vs cost: two models, same 11 records
+
+The comparison below is held to the 11 records **both** models completed, so the two
+columns describe identical work. (`gemini-3.6-flash` could not be extended to 21: it is a
+different daily quota bucket, and it is the expensive model in this pairing anyway.)
 
 | Metric | `gemini-3.6-flash` | `gemini-3.5-flash-lite` |
 |---|---|---|
@@ -55,11 +101,13 @@ Continuum's Smart Inference routing needs in order to be more than a guess.
 
 ### How to read these numbers honestly
 
-**The sample is small: n = 11.** That is a free-tier quota ceiling
-(20 requests/day/model, and one record costs more than one request), not a design
-choice. Percentages on 11 records move in ~9-point steps, so treat these as
-directional. The dataset and harness run on all 40 records unchanged — the binding
-constraint is API budget, not code.
+**The samples are small: 21 records for the headline, 11 for the head-to-head.** That
+is a free-tier quota ceiling (~20 requests/day/model, and one record costs more than one
+request), not a design choice. The 21-record sample was collected across two runs of the
+same model, prompt and schema — `src/merge_runs.py` performs that merge and refuses to
+combine runs from different models or to double-count a record id. Percentages still move
+in ~5-point steps at n=21, so treat them as directional. The dataset and harness run on
+all 40 records unchanged; the binding constraint is API budget, not code.
 
 **The two accuracy metrics disagree, and that disagreement is the actual finding.**
 `gemini-3.6-flash` wins exact-record accuracy while losing mean field accuracy,
@@ -295,13 +343,15 @@ with no API calls.
 - **This was built in one night**, specifically for a ShyftLabs application. Continuum was
   new to me when I started; the design choices here come from reading the docs and source
   that evening, not from prior production experience with it.
-- **40 records are labeled; only 11 were scored.** The Gemini free tier allows ~20
-  requests/day/model and Continuum spends more than one request per record, so the run was
-  capped by API budget rather than by the dataset or the code. Percentages on 11 records
-  move in ~9-point steps — read them as directional. Re-running the full 40 needs only a
-  paid key and `--delay`; nothing in the harness changes.
-- **The two models were run on the same 11 records**, and records lost to rate limits on
-  either side are excluded from both columns, so the comparison describes the same work.
+- **40 records are labeled; 21 were scored on the headline model, 11 on both.** The Gemini
+  free tier allows ~20 requests/day/model and Continuum spends more than one request per
+  record, so the sample was capped by API budget rather than by the dataset or the code.
+  Re-running the full 40 needs only a paid key and `--delay`; nothing in the harness changes.
+- **The 21-record sample spans two runs** of the same model, prompt and schema, merged by
+  `src/merge_runs.py`, which refuses to merge across models or to count a record twice.
+  Splitting the sample was a quota workaround, not an experimental design.
+- **The two-model comparison is held to the same 11 records**, with records lost to rate
+  limits on either side excluded from both columns, so it describes identical work.
 - **Single run, temperature 0.** No repeated-sampling variance measurement.
 - **Latency is wall-clock**, measured around the full `AgentRunner.run()` call, so it
   includes framework overhead and not just provider time. Requests are sent sequentially;
@@ -330,6 +380,7 @@ src/
   extract.py                Continuum agent + batch runner, caches results
   evaluate.py               field-level accuracy, schema validity, latency, cost
   compare.py                accuracy-vs-cost comparison across two models
+  merge_runs.py             safely combines same-model runs split by daily quota
   smoke_test.py             connectivity gate
 tests/
   test_evaluate.py          23 tests over the scoring logic, no API key needed

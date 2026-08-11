@@ -1,0 +1,99 @@
+{
+  "tag": "flash35lite_full",
+  "model": "gemini/gemini-3.5-flash-lite",
+  "record_count": 21,
+  "records_attempted": 21,
+  "records_scored": 21,
+  "infrastructure_failures": 0,
+  "infrastructure_failure_ids": [],
+  "schema_validity_rate": 1.0,
+  "exact_record_accuracy": 0.8095238095238095,
+  "field_accuracy": {
+    "brand": 0.9523809523809523,
+    "product_name": 0.9047619047619048,
+    "category": 1.0,
+    "size_value": 0.9523809523809523,
+    "size_unit": 0.9523809523809523,
+    "pack_count": 0.9523809523809523,
+    "variant": 0.9523809523809523,
+    "is_organic": 1.0
+  },
+  "mean_field_accuracy": 0.9583333333333334,
+  "latency_p50_ms": 3295.0405000010505,
+  "latency_p95_ms": 7570.451399999001,
+  "prompt_tokens": 7866,
+  "completion_tokens": 1676,
+  "reasoning_tokens": 0,
+  "total_tokens": 9542,
+  "estimated_cost_usd": 0.0065498,
+  "estimated_cost_per_1k_records_usd": 0.3118952380952381,
+  "mistakes": [
+    {
+      "id": 9,
+      "raw_text": "Tide Pods Original 42ct",
+      "errors": [
+        {
+          "field": "size_value",
+          "expected": null,
+          "got": 42.0
+        },
+        {
+          "field": "size_unit",
+          "expected": null,
+          "got": "ct"
+        },
+        {
+          "field": "pack_count",
+          "expected": 42,
+          "got": null
+        }
+      ],
+      "schema_valid": true,
+      "error": null
+    },
+    {
+      "id": 19,
+      "raw_text": "PC Organics Apple Juice 1L x4",
+      "errors": [
+        {
+          "field": "brand",
+          "expected": "PC Organics",
+          "got": "PC"
+        }
+      ],
+      "schema_valid": true,
+      "error": null
+    },
+    {
+      "id": 27,
+      "raw_text": "campbells tomato soup condensed 284 ML",
+      "errors": [
+        {
+          "field": "product_name",
+          "expected": "Tomato Soup",
+          "got": "Soup"
+        },
+        {
+          "field": "variant",
+          "expected": "Condensed",
+          "got": "Tomato Condensed"
+        }
+      ],
+      "schema_valid": true,
+      "error": null
+    },
+    {
+      "id": 30,
+      "raw_text": "Activia Probiotic Yogurt Vanilla 8x100g",
+      "errors": [
+        {
+          "field": "product_name",
+          "expected": "Probiotic Yogurt",
+          "got": "Yogurt"
+        }
+      ],
+      "schema_valid": true,
+      "error": null
+    }
+  ]
+}

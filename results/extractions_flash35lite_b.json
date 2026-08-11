@@ -1,0 +1,226 @@
+{
+  "model": "gemini/gemini-3.5-flash-lite",
+  "record_count": 10,
+  "results": [
+    {
+      "id": 5,
+      "raw_text": "Kirkland Signature Organic Extra Virgin Olive Oil 2L",
+      "prediction": {
+        "brand": "Kirkland Signature",
+        "product_name": "Extra Virgin Olive Oil",
+        "category": "pantry",
+        "size_value": 2.0,
+        "size_unit": "l",
+        "pack_count": null,
+        "variant": null,
+        "is_organic": true
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 7570.451399999001,
+      "usage": {
+        "prompt_tokens": 375,
+        "completion_tokens": 84,
+        "total_tokens": 459
+      }
+    },
+    {
+      "id": 11,
+      "raw_text": "ORGANIC BABY SPINACH 142G CLAMSHELL",
+      "prediction": {
+        "brand": null,
+        "product_name": "Baby Spinach",
+        "category": "produce",
+        "size_value": 142.0,
+        "size_unit": "g",
+        "pack_count": null,
+        "variant": null,
+        "is_organic": true
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 3649.3584999989253,
+      "usage": {
+        "prompt_tokens": 378,
+        "completion_tokens": 78,
+        "total_tokens": 456
+      }
+    },
+    {
+      "id": 25,
+      "raw_text": "ORG CARROTS 1KG BAG",
+      "prediction": {
+        "brand": null,
+        "product_name": "Carrots",
+        "category": "produce",
+        "size_value": 1.0,
+        "size_unit": "kg",
+        "pack_count": null,
+        "variant": null,
+        "is_organic": true
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 4115.246499999557,
+      "usage": {
+        "prompt_tokens": 372,
+        "completion_tokens": 75,
+        "total_tokens": 447
+      }
+    },
+    {
+      "id": 33,
+      "raw_text": "ORGANIC GROUND BEEF LEAN 450G",
+      "prediction": {
+        "brand": null,
+        "product_name": "Ground Beef",
+        "category": "meat_seafood",
+        "size_value": 450.0,
+        "size_unit": "g",
+        "pack_count": null,
+        "variant": "Lean",
+        "is_organic": true
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 3171.7969000001176,
+      "usage": {
+        "prompt_tokens": 376,
+        "completion_tokens": 80,
+        "total_tokens": 456
+      }
+    },
+    {
+      "id": 30,
+      "raw_text": "Activia Probiotic Yogurt Vanilla 8x100g",
+      "prediction": {
+        "brand": "Activia",
+        "product_name": "Yogurt",
+        "category": "dairy",
+        "size_value": 100.0,
+        "size_unit": "g",
+        "pack_count": 8,
+        "variant": "Vanilla",
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 2999.7189000005164,
+      "usage": {
+        "prompt_tokens": 377,
+        "completion_tokens": 82,
+        "total_tokens": 459
+      }
+    },
+    {
+      "id": 28,
+      "raw_text": "Old Spice Deo Swagger 85g",
+      "prediction": {
+        "brand": "Old Spice",
+        "product_name": "Deodorant",
+        "category": "personal_care",
+        "size_value": 85.0,
+        "size_unit": "g",
+        "pack_count": null,
+        "variant": "Swagger",
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 3513.059200000498,
+      "usage": {
+        "prompt_tokens": 372,
+        "completion_tokens": 81,
+        "total_tokens": 453
+      }
+    },
+    {
+      "id": 7,
+      "raw_text": "LAYS CLASSIC POTATO CHIPS 235 G",
+      "prediction": {
+        "brand": "Lay's",
+        "product_name": "Potato Chips",
+        "category": "snacks",
+        "size_value": 235.0,
+        "size_unit": "g",
+        "pack_count": null,
+        "variant": "Classic",
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 2987.5732000000426,
+      "usage": {
+        "prompt_tokens": 377,
+        "completion_tokens": 86,
+        "total_tokens": 463
+      }
+    },
+    {
+      "id": 3,
+      "raw_text": "chobani greek yogurt strawberry 5.3oz",
+      "prediction": {
+        "brand": "Chobani",
+        "product_name": "Greek Yogurt",
+        "category": "dairy",
+        "size_value": 5.3,
+        "size_unit": "oz",
+        "pack_count": null,
+        "variant": "Strawberry",
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 3015.231200000926,
+      "usage": {
+        "prompt_tokens": 375,
+        "completion_tokens": 81,
+        "total_tokens": 456
+      }
+    },
+    {
+      "id": 13,
+      "raw_text": "quaker oats old fashioned 1.2kg",
+      "prediction": {
+        "brand": "Quaker",
+        "product_name": "Oats",
+        "category": "pantry",
+        "size_value": 1.2,
+        "size_unit": "kg",
+        "pack_count": null,
+        "variant": "Old Fashioned",
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 2961.609600000884,
+      "usage": {
+        "prompt_tokens": 374,
+        "completion_tokens": 84,
+        "total_tokens": 458
+      }
+    },
+    {
+      "id": 27,
+      "raw_text": "campbells tomato soup condensed 284 ML",
+      "prediction": {
+        "brand": "Campbell's",
+        "product_name": "Soup",
+        "category": "pantry",
+        "size_value": 284.0,
+        "size_unit": "ml",
+        "pack_count": null,
+        "variant": "Tomato Condensed",
+        "is_organic": false
+      },
+      "schema_valid": true,
+      "error": null,
+      "latency_ms": 3295.0405000010505,
+      "usage": {
+        "prompt_tokens": 374,
+        "completion_tokens": 82,
+        "total_tokens": 456
+      }
+    }
+  ]
+}
