@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "raw_text": "ORG BANANA 2LB",
+    "ground_truth": { "brand": null, "product_name": "Banana", "category": "produce", "size_value": 2, "size_unit": "lb", "pack_count": null, "variant": null, "is_organic": true }
+  },
+  {
+    "id": 2,
+    "raw_text": "Colgate TP 3pk Mint",
+    "ground_truth": { "brand": "Colgate", "product_name": "Toothpaste", "category": "personal_care", "size_value": null, "size_unit": null, "pack_count": 3, "variant": "Mint", "is_organic": false }
+  },
+  {
+    "id": 3,
+    "raw_text": "chobani greek yogurt strawberry 5.3oz",
+    "ground_truth": { "brand": "Chobani", "product_name": "Greek Yogurt", "category": "dairy", "size_value": 5.3, "size_unit": "oz", "pack_count": null, "variant": "Strawberry", "is_organic": false }
+  },
+  {
+    "id": 4,
+    "raw_text": "COCA COLA 12 CANS 355ML EACH",
+    "ground_truth": { "brand": "Coca-Cola", "product_name": "Cola", "category": "beverages", "size_value": 355, "size_unit": "ml", "pack_count": 12, "variant": null, "is_organic": false }
+  },
+  {
+    "id": 5,
+    "raw_text": "Kirkland Signature Organic Extra Virgin Olive Oil 2L",
+    "ground_truth": { "brand": "Kirkland Signature", "product_name": "Extra Virgin Olive Oil", "category": "pantry", "size_value": 2, "size_unit": "l", "pack_count": null, "variant": null, "is_organic": true }
+  },
+  {
+    "id": 6,
+    "raw_text": "Kraft PB Creamy 500G",
+    "ground_truth": { "brand": "Kraft", "product_name": "Peanut Butter", "category": "pantry", "size_value": 500, "size_unit": "g", "pack_count": null, "variant": "Creamy", "is_organic": false }
+  },
+  {
+    "id": 7,
+    "raw_text": "LAYS CLASSIC POTATO CHIPS 235 G",
+    "ground_truth": { "brand": "Lay's", "product_name": "Potato Chips", "category": "snacks", "size_value": 235, "size_unit": "g", "pack_count": null, "variant": "Classic", "is_organic": false }
+  },
+  {
+    "id": 8,
+    "raw_text": "great value whole milk 4L jug",
+    "ground_truth": { "brand": "Great Value", "product_name": "Whole Milk", "category": "dairy", "size_value": 4, "size_unit": "l", "pack_count": null, "variant": null, "is_organic": false }
+  },
+  {
+    "id": 9,
+    "raw_text": "Tide Pods Original 42ct",
+    "ground_truth": { "brand": "Tide", "product_name": "Pods", "category": "household", "size_value": null, "size_unit": null, "pack_count": 42, "variant": "Original", "is_organic": false }
+  },
+  {
+    "id": 10,
+    "raw_text": "bounty paper towels 6 rolls",
+    "ground_truth": { "brand": "Bounty", "product_name": "Paper Towels", "category": "household", "size_value": null, "size_unit": null, "pack_count": 6, "variant": null, "is_organic": false }
+  },
+  {
+    "id": 11,
+    "raw_text": "ORGANIC BABY SPINACH 142G CLAMSHELL",
+    "ground_truth": { "brand": null, "product_name": "Baby Spinach", "category": "produce", "size_value": 142, "size_unit": "g", "pack_count": null, "variant": null, "is_organic": true }
+  },
+  {
+    "id": 12,
+    "raw_text": "Heinz Ketchup Tomato 750 mL squeeze",
+    "ground_truth": { "brand": "Heinz", "product_name": "Ketchup", "category": "pantry", "size_value": 750, "size_unit": "ml", "pack_count": null, "variant": "Tomato", "is_organic": false }
+  },
+  {
+    "id": 13,
+    "raw_text": "quaker oats old fashioned 1.2kg",
+    "ground_truth": { "brand": "Quaker", "product_name": "Oats", "category": "pantry", "size_value": 1.2, "size_unit": "kg", "pack_count": null, "variant": "Old Fashioned", "is_organic": false }
+  },
+  {
+    "id": 14,
+    "raw_text": "DOVE BEAUTY BAR SOAP 4 PK",
+    "ground_truth": { "brand": "Dove", "product_name": "Beauty Bar Soap", "category": "personal_care", "size_value": null, "size_unit": null, "pack_count": 4, "variant": null, "is_organic": false }
+  },
+  {
+    "id": 15,
+    "raw_text": "Tropicana OJ No Pulp 1.75L",
+    "ground_truth": { "brand": "Tropicana", "product_name": "Orange Juice", "category": "beverages", "size_value": 1.75, "size_unit": "l", "pack_count": null, "variant": "No Pulp", "is_organic": false }
+  },
+  {
+    "id": 16,
+    "raw_text": "Ben&Jerrys Ice Cream Cherry Garcia PINT",
+    "ground_truth": { "brand": "Ben & Jerry's", "product_name": "Ice Cream", "category": "frozen", "size_value": null, "size_unit": null, "pack_count": null, "variant": "Cherry Garcia", "is_organic": false }
+  },
+  {
+    "id": 17,
+    "raw_text": "MAPLE LEAF BACON 375g",
+    "ground_truth": { "brand": "Maple Leaf", "product_name": "Bacon", "category": "meat_seafood", "size_value": 375, "size_unit": "g", "pack_count": null, "variant": null, "is_organic": false }
+  },
+  {
+    "id": 18,
+    "raw_text": "FREE RUN EGGS DOZEN",
+    "ground_truth": { "brand": null, "product_name": "Eggs", "category": "dairy", "size_value": null, "size_unit": null, "pack_count": 12, "variant": "Free Run", "is_organic": false }
+  },
+  {
+    "id": 19,
+    "raw_text": "PC Organics Apple Juice 1L x4",
+    "ground_truth": { "brand": "PC Organics", "product_name": "Apple Juice", "category": "beverages", "size_value": 1, "size_unit": "l", "pack_count": 4, "variant": null, "is_organic": true }
+  },
+  {
+    "id": 20,
+    "raw_text": "Cheerios Honey Nut Cereal 460 G BOX",
+    "ground_truth": { "brand": "Cheerios", "product_name": "Cereal", "category": "pantry", "size_value": 460, "size_unit": "g", "pack_count": null, "variant": "Honey Nut", "is_organic": false }
+  },
+  {
+    "id": 21,
+    "raw_text": "clorox bleach 1.89L",
+    "ground_truth": { "brand": "Clorox", "product_name": "Bleach", "category": "household", "size_value": 1.89, "size_unit": "l", "pack_count": null, "variant": null, "is_organic": false }
+  },
+  {
+    "id": 22,
+    "raw_text": "SAN PELLEGRINO SPARKLING WATER 6X330ML",
+    "ground_truth": { "brand": "San Pellegrino", "product_name": "Sparkling Water", "category": "beverages", "size_value": 330, "size_unit": "ml", "pack_count": 6, "variant": null, "is_organic": false }
+  },
+  {
+    "id": 23,
+    "raw_text": "nutella hazelnut spread 725g jar",
+    "ground_truth": { "brand": "Nutella", "product_name": "Hazelnut Spread", "category": "pantry", "size_value": 725, "size_unit": "g", "pack_count": null, "variant": null, "is_organic": false }
+  },
+  {
+    "id": 24,
+    "raw_text": "Charmin Ultra Soft Bath Tissue 12 Mega Rolls",
+    "ground_truth": { "brand": "Charmin", "product_name": "Bath Tissue", "category": "household", "size_value": null, "size_unit": null, "pack_count": 12, "variant": "Ultra Soft", "is_organic": false }
+  },
+  {
+    "id": 25,
+    "raw_text": "ORG CARROTS 1KG BAG",
+    "ground_truth": { "brand": null, "product_name": "Carrots", "category": "produce", "size_value": 1, "size_unit": "kg", "pack_count": null, "variant": null, "is_organic": true }
+  },
+  {
+    "id": 26,
+    "raw_text": "Red Bull Energy Drink Sugarfree 250ml 4pk",
+    "ground_truth": { "brand": "Red Bull", "product_name": "Energy Drink", "category": "beverages", "size_value": 250, "size_unit": "ml", "pack_count": 4, "variant": "Sugarfree", "is_organic": false }
+  },
+  {
+    "id": 27,
+    "raw_text": "campbells tomato soup condensed 284 ML",
+    "ground_truth": { "brand": "Campbell's", "product_name": "Tomato Soup", "category": "pantry", "size_value": 284, "size_unit": "ml", "pack_count": null, "variant": "Condensed", "is_organic": false }
+  },
+  {
+    "id": 28,
+    "raw_text": "Old Spice Deo Swagger 85g",
+    "ground_truth": { "brand": "Old Spice", "product_name": "Deodorant", "category": "personal_care", "size_value": 85, "size_unit": "g", "pack_count": null, "variant": "Swagger", "is_organic": false }
+  },
+  {
+    "id": 29,
+    "raw_text": "WONDER BREAD WHITE 675G",
+    "ground_truth": { "brand": "Wonder", "product_name": "Bread", "category": "bakery", "size_value": 675, "size_unit": "g", "pack_count": null, "variant": "White", "is_organic": false }
+  },
+  {
+    "id": 30,
+    "raw_text": "Activia Probiotic Yogurt Vanilla 8x100g",
+    "ground_truth": { "brand": "Activia", "product_name": "Probiotic Yogurt", "category": "dairy", "size_value": 100, "size_unit": "g", "pack_count": 8, "variant": "Vanilla", "is_organic": false }
+  },
+  {
+    "id": 31,
+    "raw_text": "philadelphia cream cheese original 250 g brick",
+    "ground_truth": { "brand": "Philadelphia", "product_name": "Cream Cheese", "category": "dairy", "size_value": 250, "size_unit": "g", "pack_count": null, "variant": "Original", "is_organic": false }
+  },
+  {
+    "id": 32,
+    "raw_text": "Gatorade Thirst Quencher Cool Blue 591 mL",
+    "ground_truth": { "brand": "Gatorade", "product_name": "Thirst Quencher", "category": "beverages", "size_value": 591, "size_unit": "ml", "pack_count": null, "variant": "Cool Blue", "is_organic": false }
+  },
+  {
+    "id": 33,
+    "raw_text": "ORGANIC GROUND BEEF LEAN 450G",
+    "ground_truth": { "brand": null, "product_name": "Ground Beef", "category": "meat_seafood", "size_value": 450, "size_unit": "g", "pack_count": null, "variant": "Lean", "is_organic": true }
+  },
+  {
+    "id": 34,
+    "raw_text": "Listerine Cool Mint Antiseptic 1L",
+    "ground_truth": { "brand": "Listerine", "product_name": "Antiseptic", "category": "personal_care", "size_value": 1, "size_unit": "l", "pack_count": null, "variant": "Cool Mint", "is_organic": false }
+  },
+  {
+    "id": 35,
+    "raw_text": "kelloggs frosted flakes cereal 435g",
+    "ground_truth": { "brand": "Kellogg's", "product_name": "Cereal", "category": "pantry", "size_value": 435, "size_unit": "g", "pack_count": null, "variant": "Frosted Flakes", "is_organic": false }
+  },
+  {
+    "id": 36,
+    "raw_text": "Barilla Spaghetti No.5 454g",
+    "ground_truth": { "brand": "Barilla", "product_name": "Spaghetti", "category": "pantry", "size_value": 454, "size_unit": "g", "pack_count": null, "variant": "No.5", "is_organic": false }
+  },
+  {
+    "id": 37,
+    "raw_text": "BREYERS VANILLA ICE CREAM 1.66L",
+    "ground_truth": { "brand": "Breyers", "product_name": "Ice Cream", "category": "frozen", "size_value": 1.66, "size_unit": "l", "pack_count": null, "variant": "Vanilla", "is_organic": false }
+  },
+  {
+    "id": 38,
+    "raw_text": "Minute Maid Orange Juice Pulp Free 2.63 L",
+    "ground_truth": { "brand": "Minute Maid", "product_name": "Orange Juice", "category": "beverages", "size_value": 2.63, "size_unit": "l", "pack_count": null, "variant": "Pulp Free", "is_organic": false }
+  },
+  {
+    "id": 39,
+    "raw_text": "Dawn Dish Soap Original 638 mL",
+    "ground_truth": { "brand": "Dawn", "product_name": "Dish Soap", "category": "household", "size_value": 638, "size_unit": "ml", "pack_count": null, "variant": "Original", "is_organic": false }
+  },
+  {
+    "id": 40,
+    "raw_text": "presidents choice free from chicken breast 800 g",
+    "ground_truth": { "brand": "President's Choice", "product_name": "Chicken Breast", "category": "meat_seafood", "size_value": 800, "size_unit": "g", "pack_count": null, "variant": "Free From", "is_organic": false }
+  }
+]
